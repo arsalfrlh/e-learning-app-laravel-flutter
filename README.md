@@ -1,6 +1,6 @@
 ![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/student_home.png?raw=true)
 ![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/student_payment.png?raw=true)
-![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/student_lesson.png.png?raw=true)
+![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/student_lesson.png?raw=true)
 ![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/student_class.png?raw=true)
 ![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/profile.png?raw=true)
 ![alt text](https://github.com/arsalfrlh/e-learning-app-laravel-flutter/blob/main/edit_profile.png?raw=true)
